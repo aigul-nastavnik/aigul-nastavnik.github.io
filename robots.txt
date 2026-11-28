@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aigul-nastavnik.github.io/sitemap.xml
